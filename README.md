@@ -1,6 +1,6 @@
 # Minimum Distance Problem
 
-A competitive programming problem package for finding the shortest path between two vertices in a directed, unweighted graph. Output the distance and a corresponding path, or `-1` if the destination is unreachable. Created on Polygon for contest "Проба Пера".
+A competitive programming problem package for finding the shortest path between two vertices in a directed, unweighted graph. Output the distance and a corresponding path, or `-1` if the destination is unreachable. Created on Polygon for CodeForces contest "Проба Пера".
 
 ## Technologies
 
@@ -23,3 +23,7 @@ g++ -std=c++17 -O2 solutions/main_sol.cpp -o solution
 ```
 
 Input: `n m`, followed by `m` directed edges `u v`, then the start and finish vertices `s f`. Vertices are numbered from 1. The generators, validator, and checker additionally require `testlib.h`, which is not included in this repository.
+
+## Acknowledgement
+
+Thanks to Ivan Kazmenko (Gassa) for developing the D solutions and supervising the overall development of the problem.
